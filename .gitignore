@@ -10,3 +10,6 @@ __pycache__/
 e2e/facilitators/external-proxies/*
 !e2e/facilitators/external-proxies/README.md
 typescript/package-lock.json
+# Ignore local environment files
+.env
+.env.local
