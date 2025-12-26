@@ -53,6 +53,16 @@ go get github.com/coinbase/x402/go
 - **Chain and token agnostic:** we welcome contributions that add support for new chains, signing standards, or schemes, so long as they meet our acceptance criteria laid out in [CONTRIBUTING.md](https://github.com/coinbase/x402/blob/main/CONTRIBUTING.md)
 - **Trust minimizing:** all payment schemes must not allow for the facilitator or resource server to move funds, other than in accordance with client intentions
 - **Easy to use:** x402 needs to be 10x better than existing ways to pay on the internet. This means abstracting as many details of crypto as possible away from the client and resource server, and into the facilitator. This means the client/server should not need to think about gas, rpc, etc.
+  
+## Local Setup
+
+To get started, clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/hubcaps-segue/x402.git
+cd x402
+npm install
+```
 
 ## Ecosystem
 
